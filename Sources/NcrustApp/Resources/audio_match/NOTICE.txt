@@ -1,0 +1,7 @@
+Audio fingerprint extraction assets (afp.js, afp.wasm.js)
+Origin: NeteaseCloudMusicApiEnhanced/api-enhanced public/audio_match_demo
+Commit: 2aab9957dfd5231e5b192aecdb177f93ace4c92e
+Original fingerprint implementation credit: mos9527/ncm-afp
+JS wrapper license: MIT (Copyright (c) 2013-2022 Binaryify), see LICENSE.txt
+Bundled via Mei's verified Android WebView integration (ljyh223/Mei).
+Only the derived fingerprint string is sent to NetEase's audio/match API.

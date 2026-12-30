@@ -1,0 +1,49 @@
+Ncrust for macOS — Notices
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
+
+本仓库自身的 macOS 原生代码与文档（不含下述上游与第三方组件）按 MITNC-1.0 授权，
+全文见根目录 LICENSE（https://github.com/the-shop/mitnc/tree/v1.0）。
+
+一、上游 Ncrust（MIT License）
+本项目的协议实现与业务规则参考/移植自开源项目 Ncrust：
+  https://github.com/GuitaristRin/Ncrust
+上游 Ncrust 原代码本身仍以原 MIT 许可证授权，其原始许可证全文如下（依 MIT 要求保留，
+不得删除或覆盖）：
+
+----------------------------------------------------------------------
+MIT License
+
+Copyright (c) 2026 Takahashi_Rinta
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+----------------------------------------------------------------------
+
+二、听歌识曲指纹组件（第三方 MIT 资源，保持原许可）
+目录：Sources/NcrustApp/Resources/audio_match/（afp.js、afp.wasm.js 等）
+  Origin: NeteaseCloudMusicApiEnhanced/api-enhanced public/audio_match_demo
+  Commit: 2aab9957dfd5231e5b192aecdb177f93ace4c92e
+  Original fingerprint implementation credit: mos9527/ncm-afp
+  JS wrapper license: MIT (Copyright (c) 2013-2022 Binaryify)
+  Bundled via Mei's verified Android WebView integration (ljyh223/Mei).
+该目录内的 LICENSE.txt（MIT 全文）与 NOTICE.txt 原样保留，第三方组件的权利仍按其各自许可执行。
+
+三、测试共享夹具 spec/fixtures（不入库）
+测试使用的 spec/fixtures 来自上游仓库 GuitaristRin/Ncrust（MIT，标签 CrateStack-20261210A），
+仅由 scripts/sync_spec.sh 拉取到本地 gitignored 的 spec/ 目录用于运行测试，
+不作为本仓库的提交内容发布。
